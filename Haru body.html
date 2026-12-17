@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HARU | Build Your Future</title>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HARU.</div>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+    <nav id="navigation">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#services" onclick="closeMenu()">Services</a>
+        <a href="#why" onclick="closeMenu()">Why Us</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="tag">WELCOME TO HARU</div>
+
+            <h1>
+                Let's Build<br>
+                Something <span>Great.</span>
+            </h1>
+
+            <p>
+                We help businesses grow with creative ideas,
+                smart solutions and meaningful experiences.
+                Your vision is our inspiration.
+            </p>
+
+            <a href="#contact" class="btn">Let's Talk →</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <div class="about-visual">HARU</div>
+
+        <div>
+            <div class="tag">ABOUT OUR COMPANY</div>
+
+            <h2>We Make Ideas Become Reality.</h2>
+
+            <p>
+                HARU is a modern business brand focused on
+                innovation, creativity and quality.
+                We believe every great business begins
+                with a great idea.
+            </p>
+
+            <p>
+                Our goal is to help people and businesses
+                move forward with confidence and build
+                something meaningful.
+            </p>
+
+            <a href="#services" class="btn">Explore More</a>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <div class="section-title">
+            <div class="tag">WHAT WE DO</div>
+            <h2>Our Services</h2>
+            <p>Smart solutions designed to move your business forward.</p>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <div class="icon">💡</div>
+                <h3>Creative Solutions</h3>
+                <p>
+                    Fresh ideas and creative strategies
+                    to help your business stand out.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="icon">🚀</div>
+                <h3>Business Growth</h3>
+                <p>
+                    Practical solutions to help your
+                    business reach new opportunities.
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="icon">🤝</div>
+                <h3>Customer Support</h3>
+                <p>
+                    Building lasting relationships
+                    through trust and quality service.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why" id="why">
+
+        <div class="section-title">
+            <div class="tag">WHY HARU</div>
+            <h2>Why Choose Us?</h2>
+            <p>We believe in making every experience count.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <article class="why-item">
+                <div class="icon">⭐</div>
+                <h3>Quality First</h3>
+                <p>We focus on delivering quality in everything we do.</p>
+            </article>
+
+            <article class="why-item">
+                <div class="icon">🎯</div>
+                <h3>Customer Focus</h3>
+                <p>Your goals and satisfaction are important to us.</p>
+            </article>
+
+            <article class="why-item">
+                <div class="icon">⚡</div>
+                <h3>Innovation</h3>
+                <p>We embrace new ideas and smarter ways to work.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+
+        <div class="section-title">
+            <div class="tag">TESTIMONIALS</div>
+            <h2>What People Say</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="review">
+                <p>"A great experience with a professional approach."</p>
+                <h4>Customer Review</h4>
+            </article>
+
+            <article class="review">
+                <p>"Creative ideas and a very clear vision."</p>
+                <h4>Customer Review</h4>
+            </article>
+
+            <article class="review">
+                <p>"Looking forward to more opportunities together."</p>
+                <h4>Customer Review</h4>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <div class="tag">GET IN TOUCH</div>
+
+        <h2>Let's Work Together.</h2>
+
+        <p>
+            Have an idea or project in mind?
+            Send us a message.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <textarea name="message" placeholder="Your Message" required></textarea>
+
+            <button class="btn" type="submit">Send Message →</button>
+
+            <p id="formMessage" role="status"></p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <strong>HARU.</strong>
+    <p>Building Ideas. Creating Possibilities.</p>
+    <p>© 2026 HARU. All Rights Reserved.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("navigation").classList.toggle("active");
+    }
+
+    function closeMenu() {
+        document.getElementById("navigation").classList.remove("active");
+    }
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("formMessage").textContent =
+            "Thank you! Your message has been prepared. Connect a backend to receive submissions.";
+
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
